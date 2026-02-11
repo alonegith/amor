@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Declaração de Amor para Sofia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Minha Declaração de Amor para Você, Sofia</h1>
+        <p class="declaration">
+            Sofia, meu amor, desde o momento em que te conheci, meu coração se encheu de uma alegria indescritível. Você é a luz dos meus dias, a razão do meu sorriso e o sonho que eu quero viver para sempre. Eu te amo mais do que palavras podem expressar, e prometo cuidar de você, amar você e fazer você feliz todos os dias da nossa vida juntos. Você é tudo para mim, e eu sou eternamente grato por ter você ao meu lado.
+        </p>
+
+        <div class="questions">
+            <h2>Algumas Perguntas Interativas</h2>
+
+            <div class="question">
+                <label for="love-percentage">Você me ama quanto porcento?</label>
+                <input type="range" id="love-percentage" min="0" max="100" value="100">
+                <span id="percentage-display">100%</span>
+            </div>
+
+            <div class="question">
+                <p>Qual é a sua resposta para: "Você quer passar o resto da vida comigo?"</p>
+                <button class="option" data-answer="Sim, com todo o meu coração!">Sim, com todo o meu coração!</button>
+                <button class="option" data-answer="Claro que sim, meu amor!">Claro que sim, meu amor!</button>
+                <button class="option" data-answer="Para sempre e sempre!">Para sempre e sempre!</button>
+            </div>
+
+            <div class="question">
+                <p>O que você mais gosta em mim?</p>
+                <button class="option" data-answer="Seu sorriso">Seu sorriso</button>
+                <button class="option" data-answer="Sua bondade">Sua bondade</button>
+                <button class="option" data-answer="Seu amor">Seu amor</button>
+                <button class="option" data-answer="Tudo em você">Tudo em você</button>
+            </div>
+
+            <div class="question">
+                <p>Qual é o nosso lugar favorito para ir juntos?</p>
+                <button class="option" data-answer="Praia">Praia</button>
+                <button class="option" data-answer="Parque">Parque</button>
+                <button class="option" data-answer="Casa, juntos">Casa, juntos</button>
+                <button class="option" data-answer="Qualquer lugar com você">Qualquer lugar com você</button>
+            </div>
+        </div>
+
+        <div id="responses">
+            <h3>Suas Respostas:</h3>
+            <ul id="response-list"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
